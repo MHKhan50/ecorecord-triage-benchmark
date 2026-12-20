@@ -196,3 +196,9 @@ Software (code, notebooks, results): [doi:10.5281/zenodo.24227218](https://doi.o
 ## Licence and citation
 
 Code: MIT. Synthetic dataset: CC0-1.0. See `LICENSE`, `data/DATA_CARD.md` and `CITATION.cff`.
+
+## Authors
+
+**Muzammal Hussain**
+
+Software engineer, data scientist and AI researcher based in Glasgow, United Kingdom (ORCID: [0009-0001-2570-5686](https://orcid.org/0009-0001-2570-5686)).
