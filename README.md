@@ -119,6 +119,17 @@ Local run on 14 November 2026: MacBook (Apple silicon), Ollama 0.40.16, temperat
 
 ![Exact issue set and triage action by condition](results/fig_conditions.png)
 
+![The model's own action against the documented policy applied in code to the model's issues](paper/figures/fig_code_policy.png)
+
+*When the triage policy is applied in code to the issues the model found, llama3.1:8b reaches 100% correct actions
+in both tool conditions; the model's own action choice is where the remaining errors come from.*
+
+![Detecting against deciding, here and in the procurement benchmark](paper/figures/fig_detect_decide.png)
+
+*Across this benchmark and the companion procurement benchmark ([ProcureGateBench](https://github.com/MHKhan50/ProcureGateBench)),
+the models detect issues more reliably than they decide what to do, and keep a fixed process order least of all.
+Bars show 95% intervals.*
+
 **What the validators add (RQ1, H2).** Without tools both models almost never return the exact issue set (7.0% and 9.6%) and pick the right action for about a quarter of records. Against the all-tools condition this is a drop of 93.0 [80.7, 100.0] points for llama3.1:8b and 79.8 [63.2, 95.6] points for qwen2.5:3b. Without tools llama3.1:8b flagged every clean record (0% left clean). On this set the validators, not the models, do most of the detection.
 
 **Letting the model choose its checks (RQ2).** llama3.1:8b kept a perfect issue set when it chose its own tools (tool recall 96.1%). qwen2.5:3b skipped more checks (tool recall 86.5%) and its exact issue set fell by 10.5 points [−26.3, 0.0]; it failed every record in the missing-coordinate and non-numeric-coordinate families. The intervals touch zero, so this is a direction, not a settled difference.
